@@ -10,4 +10,6 @@ You'll need a plethora of Python interpreters (as defined in [`tox.ini`](https:/
 Roadmap
 -------
 
-Milestones are over [here](https://github.com/wxl/blogofobe/milestones). Beyond this, we'll need to work on more difficult bugs which may or may not require more dramatic 
+Milestones are over [here](https://github.com/wxl/blogofobe/milestones). 
+
+Beyond this, we'll need to work on more difficult bugs which may or may not require more dramatic changes, thereby making for more dramatic changes to version.
