@@ -1,1 +1,1 @@
-Welcome to the blogofobe wiki!
+Not much here yet, except for the [Roadmap](/wxl/blogofobe/wiki/Roadmap).
