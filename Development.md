@@ -5,7 +5,10 @@ Excellent! We don't have an email list yet, but you can [email `wxl`](mailto:wxl
 
 You might get a better response from IRC at [#blogofobe on FreeNode](irc://chat.freenode.org/blogofobe), where the other developers hang out.
 
-You'll need a plethora of Python interpreters (as defined in [`tox.ini`](https://github.com/wxl/blogofobe/blob/plugins/tox.ini)), so make sure you've got those. ☺
+Requirements
+------------
+
+You'll need a plethora of Python interpreters (as defined in [`tox.ini`](https://github.com/wxl/blogofobe/blob/plugins/tox.ini)), so make sure you've got those. ☺ [`pyenv`](https://github.com/yyuu/pyenv) is the easiest way to do so. I suggest the [`pyenv-implicit`](https://github.com/concordusapps/pyenv-implict) plugin so `tox` doesn't get confused about which point release to use.
 
 Roadmap
 -------
