@@ -1,9 +1,9 @@
 Want to help?
 -------------
 
-Excellent! We don't have an email list yet, but you can [email `wxl`](mailto:wxl@polka.bike?subject=blogofobe%20development). 
+Excellent! Please join the [mailing list][] to get involved in the discussion.
 
-You might get a better response from IRC at [#blogofobe on FreeNode](irc://chat.freenode.org/blogofobe), where the other developers hang out.
+You might get a quicker response from IRC at [#blogofobe on FreeNode](irc://chat.freenode.org/blogofobe), where the other developers hang out.
 
 Requirements
 ------------
@@ -16,3 +16,5 @@ Roadmap
 Milestones are over [here](https://github.com/wxl/blogofobe/milestones). 
 
 Beyond this, we'll need to work on more difficult bugs which may or may not require more dramatic changes, thereby making for more dramatic changes to version.
+
+[mailing list]: http://www.freelists.org/list/blogofobe
